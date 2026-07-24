@@ -18,8 +18,6 @@ const instrumentSerif = Instrument_Serif({
   preload: true,
 })
 
-export const runtime = "edge"
-
 export const metadata: Metadata = {
   title: "Brillance - Effortless Custom Contract Billing",
   description:
